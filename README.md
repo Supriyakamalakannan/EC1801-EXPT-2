@@ -78,6 +78,7 @@ Y_NOT = A'
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 Output
 # OUTPUT
+<img width="1848" height="831" alt="Screenshot 2026-11-14 090724" src="https://github.com/user-attachments/assets/3726fbd6-1e80-4073-a3d6-5ae0035b8f77" />
 
 
  
